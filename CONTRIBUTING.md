@@ -45,11 +45,12 @@ See [docs/development/GETTING_STARTED.md](./docs/development/GETTING_STARTED.md)
 
 ## 4. Workflow, Branches & Commits
 
-1. Fork or branch from `main`.
+1. Fork or branch from `main` (`main` is branch-protected; direct pushes, deletions, and force-pushes are disabled so every change enters via pull request).
 2. Use scoped branch names (`feat/<topic>`, `fix/<topic>`, `docs/<topic>`, `security/<topic>`, `chore/<topic>`).
 3. Keep pull requests small and focused where practical.
 4. Write concise **[Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/)** subjects (`feat:`, `fix:`, `docs:`, `refactor:`, `test:`, `chore:`).
 5. **Sign off every commit under the Developer Certificate of Origin (`git commit -s`):** see Section 6 below.
+6. Ensure branches are up to date with `main` and all required CI, CodeQL, and `DCO` checks pass before merge.
 
 ---
 
@@ -97,7 +98,7 @@ Signed-off-by: Your Real Name <you@example.com>
 - **Real Name Required for Legal Record:** Use a real, non-anonymous contributor name that matches your DCO certification (pseudonymous initials are discouraged for provenance clarity).
 - **Email Privacy Tip:** If you prefer not to publish a personal email address in Git history, configure Git with your GitHub noreply email (`git config user.email "<username>@users.noreply.github.com"` or your numeric GitHub noreply address from GitHub Email Settings).
 - **DCO Sign-Off vs. Cryptographic Signing (`-s` vs `-S`):** `-s` (`Signed-off-by:`) is your legal **DCO attestation** (`DCO 1.1`). It is distinct from cryptographic commit signature verification (`git commit -S` using GPG or SSH keys). You may combine both (`git commit -s -S`), while `-s` is what satisfies DCO attribution.
-- **Automated Check Status:** **DCO 1.1** `Signed-off-by:` trailers are required by project policy and checked during review; automated PR commit-trailer enforcement on GitHub (via the DCO GitHub App or a CI check) has not yet been enabled.
+- **Automated Check Status:** Automated **DCO 1.1** enforcement is **active** on pull requests targeting `main` via the `DCO` check (DCO-2 GitHub App), enforced through `Main Branch Protection` alongside required CI checks (`Verify Web App & Tests` and `Verify PostgreSQL Migrations, Schema & Seed`). Every commit in a pull request must carry a valid `Signed-off-by:` trailer.
 - Include standard two-line SPDX headers (`SPDX-FileCopyrightText` and `SPDX-License-Identifier: AGPL-3.0-only`) on new first-party source, script, and test files, and preserve all upstream third-party copyright notices.
 
 ---
