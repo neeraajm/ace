@@ -48,6 +48,7 @@ Welcome to the official documentation for **ACE (Adaptive Campus Ecosystem)**, a
 - [Governance Model](../GOVERNANCE.md) — Founder-led Phase I structure, core principles, community governance transition, succession, and commercial independence
 - [Maintainers](../MAINTAINERS.md) — Current human maintainer (`@neeraajm`), stewardship responsibilities, and AI non-authorship rule
 - [Contributing & DCO 1.1](../CONTRIBUTING.md) — Development workflow, [DCO 1.1](../DCO) `Signed-off-by` requirement, AI-assisted contribution rules, and [Code of Conduct](../CODE_OF_CONDUCT.md)
+- [Support & Community Channels](../SUPPORT.md) — [GitHub Discussions](https://github.com/neeraajm/ace/discussions), issue reporting, and official project contact (`adaptivecampus@gmail.com`)
 - [Agent Instructions](../AGENTS.md) — Canonical AI coding assistant rules (referenced cleanly by [CLAUDE.md](../CLAUDE.md))
 - [Security & Privacy Policies](../SECURITY.md) — Confidential vulnerability reporting and [technical privacy model](../PRIVACY.md)
 - [Licensing Guide](./legal/LICENSING.md) — Plain-language overview of ACE's `AGPL-3.0-only` license, Section 13 network deployment rules, third-party fonts/dependencies, and privacy boundaries

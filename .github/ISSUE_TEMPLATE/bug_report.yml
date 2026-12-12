@@ -8,7 +8,7 @@ body:
     attributes:
       value: |
         > **Security & Privacy Reminder:**
-        > - **Do not** report security vulnerabilities here — use confidential disclosure guidance in `SECURITY.md`.
+        > - **Do not** report security vulnerabilities here — report confidentially via [GitHub Private Vulnerability Reporting](https://github.com/neeraajm/ace/security/advisories/new) (`SECURITY.md`).
         > - **Do not** paste `.env` files, PostgreSQL URLs, `AUTH_SESSION_SECRET`, real student rosters, student registration/government IDs, or unredacted institutional screenshots.
   - type: input
     id: version

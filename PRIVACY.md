@@ -59,3 +59,11 @@ Based strictly on the current schema and API implementation:
 3. **No Automated Self-Service Account Deletion:** Administrators must manage account provisioning, password resets (outside authenticated self-service change-password), and institutional archival/deletion policies directly in PostgreSQL.
 4. **Transport Security:** Always terminate TLS/HTTPS in front of Next.js in deployment so `att_session` cookies automatically carry `Secure`.
 5. **License Scope vs. Personal Data Privacy:** ACE's `AGPL-3.0-only` open-source software license ([docs/legal/LICENSING.md](./docs/legal/LICENSING.md)) applies strictly to source code, build scripts, and notice obligations—it never permits or requires sharing `.env*`, session signing secrets, institutional student records, or database backups as "Corresponding Source".
+
+---
+
+## 6. Privacy Questions & Disclosure Channels
+
+- **Institutional deployments:** Students, faculty, and staff should direct data-access, correction, or institutional privacy policy inquiries to their deploying school, college, or administrator.
+- **Security or privacy vulnerabilities in upstream ACE software:** Report confidentially through [GitHub Private Vulnerability Reporting](https://github.com/neeraajm/ace/security/advisories/new) ([SECURITY.md](./SECURITY.md))—never post suspected exploits or confidential details publicly.
+- **General upstream privacy & data-handling questions:** Start a public conversation in [GitHub Discussions](https://github.com/neeraajm/ace/discussions) or write to **ACE** at [`adaptivecampus@gmail.com`](mailto:adaptivecampus@gmail.com) (using sanitized, non-confidential details only).

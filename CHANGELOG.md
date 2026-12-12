@@ -10,6 +10,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Changed
+
+- Established ACE's active post-publication reporting and community channels across [`SECURITY.md`](./SECURITY.md) (GitHub Private Vulnerability Reporting via `https://github.com/neeraajm/ace/security/advisories/new`), [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md) (`adaptivecampus@gmail.com` with single-maintainer transparency), [`SUPPORT.md`](./SUPPORT.md), [`GOVERNANCE.md`](./GOVERNANCE.md), [`CONTRIBUTING.md`](./CONTRIBUTING.md), [`PRIVACY.md`](./PRIVACY.md), [`MAINTAINERS.md`](./MAINTAINERS.md), [`README.md`](./README.md), [`docs/README.md`](./docs/README.md), and [`.github/ISSUE_TEMPLATE/`](./.github/ISSUE_TEMPLATE/config.yml) with GitHub Discussions enabled.
+
 ### Fixed
 
 - Bound JSON request streams before buffering so chunked or understated bodies cannot bypass memory limits.

@@ -1,4 +1,11 @@
-# Before public GitHub launch, once neeraajm/ace and Private Vulnerability
-# Reporting are live, maintainer can optionally configure verified contact_links here.
-# Security reports MUST follow SECURITY.md rather than public issues.
 blank_issues_enabled: true
+contact_links:
+  - name: Security Vulnerability (Private Disclosure)
+    url: https://github.com/neeraajm/ace/security/advisories/new
+    about: Confidentially report security vulnerabilities via GitHub Private Vulnerability Reporting — never open public issues.
+  - name: Questions, Ideas & Community Discussions
+    url: https://github.com/neeraajm/ace/discussions
+    about: Ask setup questions, share campus workflow feedback, or propose major features in GitHub Discussions.
+  - name: Code of Conduct & General Contact (adaptivecampus@gmail.com)
+    url: https://github.com/neeraajm/ace/blob/main/CODE_OF_CONDUCT.md
+    about: Report confidential Code of Conduct concerns or contact ACE for general inquiries at adaptivecampus@gmail.com.

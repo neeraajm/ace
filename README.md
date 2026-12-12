@@ -268,7 +268,8 @@ ACE is structured as an independent open-source project currently operating unde
 | Governance, Roles & Transition Path | [GOVERNANCE.md](./GOVERNANCE.md) |
 | Current Human Maintainer | [MAINTAINERS.md](./MAINTAINERS.md) |
 | Development Workflow, DCO 1.1 & AI Policy | [CONTRIBUTING.md](./CONTRIBUTING.md) & [DCO](./DCO) |
-| Community Standards & Reporting | [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) |
+| Community Discussions, Support & Contact | [GitHub Discussions](https://github.com/neeraajm/ace/discussions) · [SUPPORT.md](./SUPPORT.md) · [`adaptivecampus@gmail.com`](mailto:adaptivecampus@gmail.com) |
+| Community Standards & Conduct Reporting | [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) |
 | Canonical AI Coding Instructions | [AGENTS.md](./AGENTS.md) (referenced by [CLAUDE.md](./CLAUDE.md)) |
 
 ---
@@ -277,7 +278,7 @@ ACE is structured as an independent open-source project currently operating unde
 
 Verified technical safeguards in the current pre-release codebase include server-enforced role/class scoping, Argon2id/`scrypt` password hashing, revocable SHA-256 `auth_sessions`, atomic PostgreSQL `auth_rate_limits` (`503` fail-closed in `preview`/`production`), Next.js `proxy.ts` per-request nonce CSP and Same-Origin/Fetch-Metadata CSRF protection, explicit `ACE_APP_ENV` / `ACE_DB_ENV` / `ACE_STORAGE_MODE` separation, immutable forward-only Drizzle SQL migrations, and CSV formula neutralization.
 
-Because ACE is currently in pre-release development towards `v0.1.0` with no formal third-party audit or regulatory certification, institutions must perform their own security, TLS, proxy, and privacy review before processing real student records. **Never open public issues for suspected security flaws**—see [SECURITY.md](./SECURITY.md) and [PRIVACY.md](./PRIVACY.md).
+Because ACE is currently in pre-release development towards `v0.1.0` with no formal third-party audit or regulatory certification, institutions must perform their own security, TLS, proxy, and privacy review before processing real student records. **Never open public issues for suspected security flaws**—report confidentially via [GitHub Private Vulnerability Reporting](https://github.com/neeraajm/ace/security/advisories/new) ([SECURITY.md](./SECURITY.md)), and review [PRIVACY.md](./PRIVACY.md). For Code of Conduct concerns or general project inquiries, contact **ACE** at [`adaptivecampus@gmail.com`](mailto:adaptivecampus@gmail.com).
 
 ---
 

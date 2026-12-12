@@ -42,13 +42,15 @@ This Code of Conduct applies within all community spaces, and also applies when 
 
 ## Enforcement & Confidential Reporting
 
-Instances of abusive, harassing, privacy-violating, or otherwise unacceptable behavior should be reported confidentially rather than debated publicly in issue threads.
+Instances of abusive, harassing, privacy-violating, or otherwise unacceptable behavior should be reported confidentially rather than debated publicly in issue or discussion threads.
 
-> **Current Reporting Limitation (Pre-Publication):** ACE is in pre-release preparation and currently has a single human maintainer (**Neeraj M**). An independent/dedicated Code of Conduct reporting contact or alias has **not yet been configured**. Prior to public repository launch, the maintainer must configure and verify a dedicated private reporting email or mechanism here before opening public issues or discussions.
+Please submit confidential Code of Conduct reports to **ACE** at **[`adaptivecampus@gmail.com`](mailto:adaptivecampus@gmail.com)** (with a helpful subject such as `Code of Conduct Report` and any relevant links, usernames, dates, or context you are comfortable sharing).
+
+Please keep channel boundaries clear: use [`adaptivecampus@gmail.com`](mailto:adaptivecampus@gmail.com) for Code of Conduct reports and general project correspondence, [GitHub Private Vulnerability Reporting](https://github.com/neeraajm/ace/security/advisories/new) ([SECURITY.md](./SECURITY.md)) for security flaws, and public Issues or Discussions for ordinary bugs and ideas.
 
 All complaints will be reviewed and investigated promptly, confidentially, and fairly, with moderation decisions documented privately:
 
-- **Conflicts of Interest & Maintainer Complaints:** Anyone involved in an incident or holding a conflict of interest must recuse themselves from handling or deciding the response. Once multiple maintainers or community stewards exist (Phase II/III in [GOVERNANCE.md](./GOVERNANCE.md)), reports involving a maintainer must be handled exclusively by uninvolved stewards/maintainers. Until additional uninvolved stewards exist, an independent reporting escalation mechanism should be established alongside contributor growth and is noted openly as a current Phase I governance limitation.
+- **Single-Maintainer Transparency & Conflicts of Interest:** **ACE** currently has a single human maintainer (**Neeraj M**), who receives reports sent to `adaptivecampus@gmail.com`. Because no additional stewards or third-party oversight body exist during Phase I of [GOVERNANCE.md](./GOVERNANCE.md), there is **no independent escalation mechanism** for complaints involving the maintainer yet—this single-maintainer governance limitation is disclosed openly so community members can make informed decisions about participation. Once co-maintainers or community stewards exist (Phase II/III in [GOVERNANCE.md](./GOVERNANCE.md)), anyone involved in an incident or holding a conflict of interest must recuse themselves, and reports involving a maintainer must be handled exclusively by uninvolved stewards or maintainers alongside an independent reporting alias.
 
 ## Enforcement Guidelines
 

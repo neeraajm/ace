@@ -7,7 +7,7 @@
 | **Project Name** | ACE |
 | **Full Name** | Adaptive Campus Ecosystem |
 | **Founder & Initial Lead Maintainer** | Neeraj M (`@neeraajm`) |
-| **Intended Repository** | `neeraajm/ace` *(publication pending)* |
+| **Repository** | [`neeraajm/ace`](https://github.com/neeraajm/ace) |
 | **License** | `AGPL-3.0-only` ([LICENSE](./LICENSE)) |
 | **Current Target Baseline** | `0.1.0` *(pre-release; targeting first official release `v0.1.0`)* |
 | **Current Governance Phase** | Founder-led, designed to transition to community governance |
@@ -175,17 +175,18 @@ Release authority follows [docs/development/VERSIONING.md](./docs/development/VE
 
 ---
 
-## 10. Intended Community Channels & Repository Governance Setup
+## 10. Community Channels & Repository Governance
 
-Once `neeraajm/ace` is published on GitHub, public collaboration uses standard repository features *(not yet active during initial pre-release preparation)*:
+Public collaboration for [`neeraajm/ace`](https://github.com/neeraajm/ace) uses dedicated GitHub and official project contact channels so community, technical, conduct, and security matters stay clearly separated:
 
-| Purpose | Intended GitHub Channel |
+| Purpose | Official Channel |
 |---|---|
-| Bug reports, doc errors, UX feedback | GitHub Issues ([templates](./.github/ISSUE_TEMPLATE/)) |
-| Feature proposals, Q&A, announcements | GitHub Discussions *(planned at publication)* |
-| Code & documentation contributions | Pull Requests ([template](./.github/PULL_REQUEST_TEMPLATE.md)) |
-| Architecture proposals | RFC discussions & `docs/architecture/adr/` |
-| Security vulnerabilities | GitHub Private Vulnerability Reporting ([SECURITY.md](./SECURITY.md)) |
+| Bug reports, doc errors, UX feedback | [GitHub Issues](https://github.com/neeraajm/ace/issues/new/choose) ([templates](./.github/ISSUE_TEMPLATE/)) |
+| Feature proposals, Q&A, announcements | [GitHub Discussions](https://github.com/neeraajm/ace/discussions) |
+| Code & documentation contributions | [Pull Requests](https://github.com/neeraajm/ace/pulls) ([template](./.github/PULL_REQUEST_TEMPLATE.md)) |
+| Architecture proposals | RFC threads in [GitHub Discussions](https://github.com/neeraajm/ace/discussions) & `docs/architecture/adr/` |
+| Security vulnerabilities | [GitHub Private Vulnerability Reporting](https://github.com/neeraajm/ace/security/advisories/new) ([SECURITY.md](./SECURITY.md)) |
+| Code of Conduct & general correspondence | **ACE** — [`adaptivecampus@gmail.com`](mailto:adaptivecampus@gmail.com) ([CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md), [SUPPORT.md](./SUPPORT.md)) |
 | Software releases | GitHub Releases ([RELEASING.md](./docs/development/RELEASING.md)) |
 
-Recommended remote repository settings to activate at public GitHub launch: branch rulesets for `main` preserving solo-maintainer merge agility while enabling required CI (`verify-web`, `verify-postgres-schema`), GitHub Discussions, Private Vulnerability Reporting, Dependabot alerts, least-privilege workflow permissions, and automated **DCO 1.1** pull-request sign-off enforcement (via either the DCO GitHub App check or a CI commit-trailer verification workflow). Note that [`.github/CODEOWNERS`](./.github/CODEOWNERS) identifies review ownership only and does not independently restrict merges without remote branch protection enabled.
+On GitHub, **Issues**, **Discussions**, **Private Vulnerability Reporting**, Dependabot security/version updates, and CI verification workflows (`Verify Web App & Tests` and `Verify PostgreSQL Migrations, Schema & Seed` in [`.github/workflows/ci.yml`](./.github/workflows/ci.yml)) are active. Recommended ongoing repository protections include configuring branch rulesets on `main` (enforcing required CI checks while preserving solo-maintainer agility) and enabling automated **DCO 1.1** pull-request sign-off enforcement (via either the DCO GitHub App or a CI commit-trailer verification check). Note that [`.github/CODEOWNERS`](./.github/CODEOWNERS) identifies review ownership only and does not independently restrict merges without remote branch protection enabled.

@@ -16,19 +16,27 @@ Before opening an issue or discussion, check whether your question is covered in
 
 ---
 
-## Intended Community Channels (GitHub)
+## Community & Support Channels
 
-Once the `neeraajm/ace` repository is published publicly on GitHub *(not yet active during pre-release preparation)*, support and collaboration use GitHub exclusively—no external chat server or separate support portal is required:
+We welcome questions, campus workflow ideas, bug reports, and contributions from students, educators, administrators, and developers. Use the right channel below so every message goes to the best place:
 
 | Topic | Channel |
 |---|---|
-| Questions, ideas, announcements, major feature proposals | **GitHub Discussions** *(to be enabled at publication)* |
-| Reproducible bugs, doc issues, accessibility/usability feedback | **GitHub Issues** ([`.github/ISSUE_TEMPLATE/`](./.github/ISSUE_TEMPLATE/)) |
-| Code, test, or doc changes | **GitHub Pull Requests** ([CONTRIBUTING.md](./CONTRIBUTING.md)) |
-| Suspected security vulnerabilities | **GitHub Private Vulnerability Reporting** ([SECURITY.md](./SECURITY.md)) |
+| Questions, ideas, announcements, major feature proposals | **[GitHub Discussions](https://github.com/neeraajm/ace/discussions)** |
+| Reproducible bugs, doc issues, accessibility/usability feedback | **[GitHub Issues](https://github.com/neeraajm/ace/issues/new/choose)** ([`.github/ISSUE_TEMPLATE/`](./.github/ISSUE_TEMPLATE/)) |
+| Code, test, or documentation changes | **[GitHub Pull Requests](https://github.com/neeraajm/ace/pulls)** ([CONTRIBUTING.md](./CONTRIBUTING.md)) |
+| Suspected security vulnerabilities | **[GitHub Private Vulnerability Reporting](https://github.com/neeraajm/ace/security/advisories/new)** ([SECURITY.md](./SECURITY.md)) |
+| Confidential Code of Conduct reports | **ACE** — [`adaptivecampus@gmail.com`](mailto:adaptivecampus@gmail.com) ([CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md)) |
+| General project correspondence | **ACE** — [`adaptivecampus@gmail.com`](mailto:adaptivecampus@gmail.com) |
+
+### When to Use Email vs. GitHub
+
+- **Use [GitHub Discussions](https://github.com/neeraajm/ace/discussions) or [Issues](https://github.com/neeraajm/ace/issues)** whenever your question or feedback can safely be public—shared answers help the entire ACE community.
+- **Use [GitHub Private Vulnerability Reporting](https://github.com/neeraajm/ace/security/advisories/new)** strictly for suspected security flaws rather than general email or public threads.
+- **Email ACE at [`adaptivecampus@gmail.com`](mailto:adaptivecampus@gmail.com)** for confidential Code of Conduct reports, institutional evaluation inquiries, collaboration outreach, or general questions you prefer to handle privately.
 
 ---
 
 ## Strict Privacy Reminder
 
-Never post `.env*` files, database URLs, session signing secrets, raw cookies, real institutional student rosters, registration/government IDs, or unredacted student screenshots in public Issues or Discussions. Follow [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) across all interactions.
+Never post `.env*` files, database URLs, session signing secrets, raw cookies, real institutional student rosters, registration/government IDs, or unredacted student screenshots in public Issues, Discussions, or general email. Follow [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) across all interactions.

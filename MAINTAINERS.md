@@ -7,6 +7,8 @@
 | **Neeraj M** | Founder & Lead Maintainer | `@neeraajm` | Overall product architecture, security & privacy review, code review, documentation, and release authorization |
 
 > **Transparency Note:** Neeraj M is currently the sole human maintainer as ACE develops towards its first official release, `v0.1.0`. No hypothetical maintainer teams or steering council seats exist yet. See [GOVERNANCE.md](./GOVERNANCE.md) for how contributors grow into shared maintainership.
+>
+> **Official Project Contact:** For general project correspondence or confidential Code of Conduct reports, contact **ACE** at [`adaptivecampus@gmail.com`](mailto:adaptivecampus@gmail.com). Report suspected security flaws confidentially via [GitHub Private Vulnerability Reporting](https://github.com/neeraajm/ace/security/advisories/new) ([SECURITY.md](./SECURITY.md)), and use [GitHub Discussions](https://github.com/neeraajm/ace/discussions) for public Q&A and ideas.
 
 ---
 

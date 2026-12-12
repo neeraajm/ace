@@ -17,7 +17,13 @@
 
 Publicly disclosing authentication bypasses, session forgery flaws, authorization escapes, credential leaks, or injection bugs puts deploying institutions and student records at immediate risk.
 
-> **Maintainer Setup Pending (Pre-Publication):** Prior to making `neeraajm/ace` public on GitHub, the Lead Maintainer (**Neeraj M**) must enable **GitHub Private Vulnerability Reporting** (`Settings -> Code security -> Private vulnerability reporting`) and/or supply a verified private security reporting contact here. Do not commit unverified placeholder contact emails.
+Report suspected security vulnerabilities confidentially using **GitHub Private Vulnerability Reporting** (primary security disclosure channel):
+
+- **Report privately on GitHub:** [https://github.com/neeraajm/ace/security/advisories/new](https://github.com/neeraajm/ace/security/advisories/new) *(or via **Security -> Advisories -> Report a vulnerability** in the [`neeraajm/ace`](https://github.com/neeraajm/ace) repository)*
+
+Private vulnerability reports go directly to the maintainer in a confidential workspace so we can investigate, patch, and coordinate advisory details safely before public disclosure.
+
+*(If you do not have a GitHub account or cannot access the advisory form, email **ACE** at [`adaptivecampus@gmail.com`](mailto:adaptivecampus@gmail.com) simply to arrange private disclosure—avoid sending raw credentials, database URIs, or production records in an initial email.)*
 
 When submitting a private report, please include:
 
@@ -43,10 +49,12 @@ When submitting a private report, please include:
 
 ---
 
-## Distinguishing Security Reports from Ordinary Bugs
+## Distinguishing Security Reports from Other Channels
 
-- **Security vulnerabilities** (auth/session/RBAC bypasses, CSRF/CSP weaknesses, SQL/CSV injection, leaked credentials/secrets): report privately per the disclosure process above.
-- **Ordinary software defects** (UI alignment bugs, non-security API validation issues, documentation errors, accessibility improvements): file a normal sanitized report via `.github/ISSUE_TEMPLATE/`.
+- **Security vulnerabilities** (auth/session/RBAC bypasses, CSRF/CSP weaknesses, SQL/CSV injection, leaked credentials/secrets): report confidentially via [GitHub Private Vulnerability Reporting](https://github.com/neeraajm/ace/security/advisories/new).
+- **Code of Conduct & harassment concerns:** report confidentially under [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) via [`adaptivecampus@gmail.com`](mailto:adaptivecampus@gmail.com).
+- **Ordinary software defects** (UI alignment bugs, non-security API validation issues, documentation errors, accessibility improvements): file a sanitized [GitHub Issue](https://github.com/neeraajm/ace/issues/new/choose) via [`.github/ISSUE_TEMPLATE/`](./.github/ISSUE_TEMPLATE/).
+- **Questions, ideas & general feedback:** start a thread in [GitHub Discussions](https://github.com/neeraajm/ace/discussions) or check [SUPPORT.md](./SUPPORT.md).
 
 ---
 

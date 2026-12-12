@@ -7,7 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        > **Proposal Note:** Larger architectural or product changes may be discussed in GitHub Discussions prior to implementation (see `GOVERNANCE.md`).
+        > **Proposal Note:** Larger architectural or product changes may be discussed in [GitHub Discussions](https://github.com/neeraajm/ace/discussions) prior to implementation (see `GOVERNANCE.md`).
         > Never include private institutional rosters, credentials, database URIs, or confidential institutional details.
   - type: dropdown
     id: role

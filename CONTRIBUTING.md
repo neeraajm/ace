@@ -1,6 +1,6 @@
 # Contributing to ACE
 
-Thank you for your interest in contributing to **ACE (Adaptive Campus Ecosystem)**. Please read this guide alongside [GOVERNANCE.md](./GOVERNANCE.md), [MAINTAINERS.md](./MAINTAINERS.md), and [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) before opening an issue or pull request.
+Thank you for your interest in contributing to **ACE (Adaptive Campus Ecosystem)**. Please read this guide alongside [GOVERNANCE.md](./GOVERNANCE.md), [MAINTAINERS.md](./MAINTAINERS.md), [SUPPORT.md](./SUPPORT.md), and [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) before opening a discussion, issue, or pull request.
 
 ---
 
@@ -19,7 +19,7 @@ Meaningful contributions extend beyond application code:
 - **Academic & educator workflow feedback**
 - **Documentation improvements, tutorials, and onboarding guides**
 - **Tests, security hardening reviews, and bug fixes**
-- **Feature proposals** (use GitHub Discussions for major changes before writing large patches; see RFC/ADR guidance in [GOVERNANCE.md](./GOVERNANCE.md))
+- **Feature proposals** (use [GitHub Discussions](https://github.com/neeraajm/ace/discussions) for questions, ideas, and major changes before writing large patches; see RFC/ADR guidance in [GOVERNANCE.md](./GOVERNANCE.md))
 
 ---
 
@@ -97,7 +97,7 @@ Signed-off-by: Your Real Name <you@example.com>
 - **Real Name Required for Legal Record:** Use a real, non-anonymous contributor name that matches your DCO certification (pseudonymous initials are discouraged for provenance clarity).
 - **Email Privacy Tip:** If you prefer not to publish a personal email address in Git history, configure Git with your GitHub noreply email (`git config user.email "<username>@users.noreply.github.com"` or your numeric GitHub noreply address from GitHub Email Settings).
 - **DCO Sign-Off vs. Cryptographic Signing (`-s` vs `-S`):** `-s` (`Signed-off-by:`) is your legal **DCO attestation** (`DCO 1.1`). It is distinct from cryptographic commit signature verification (`git commit -S` using GPG or SSH keys). You may combine both (`git commit -s -S`), while `-s` is what satisfies DCO attribution.
-- **Automated Check Status:** Prior to public repository publication (`neeraajm/ace`), remote DCO enforcement is not yet active on GitHub. Enabling automated DCO PR checking (either via the GitHub DCO App or a PR commit-trailer check in CI) is scheduled for public repository launch.
+- **Automated Check Status:** **DCO 1.1** `Signed-off-by:` trailers are required by project policy and checked during review; automated PR commit-trailer enforcement on GitHub (via the DCO GitHub App or a CI check) has not yet been enabled.
 - Include standard two-line SPDX headers (`SPDX-FileCopyrightText` and `SPDX-License-Identifier: AGPL-3.0-only`) on new first-party source, script, and test files, and preserve all upstream third-party copyright notices.
 
 ---
@@ -123,4 +123,4 @@ Contributors must **never** include in issues, pull requests, screenshots, logs,
 - Live database URLs, `AUTH_SESSION_SECRET`, API keys, or production credentials
 - Local workspace state files (`.attendance-dev.json`, `.env*`)
 
-Report suspected security vulnerabilities strictly through the confidential workflow described in [SECURITY.md](./SECURITY.md).
+Report suspected security vulnerabilities strictly through [GitHub Private Vulnerability Reporting](https://github.com/neeraajm/ace/security/advisories/new) as described in [SECURITY.md](./SECURITY.md). For confidential Code of Conduct reports or general project correspondence, email **ACE** at [`adaptivecampus@gmail.com`](mailto:adaptivecampus@gmail.com); for public questions and design feedback, join [GitHub Discussions](https://github.com/neeraajm/ace/discussions).
