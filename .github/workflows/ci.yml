@@ -25,6 +25,7 @@ jobs:
     env:
       AUTH_SESSION_SECRET: ci-synthetic-test-session-secret-0123456789abcdef
       ATTENDANCE_POC_MODE: "false"
+      NEXT_PUBLIC_SOURCE_CODE_URL: "${{ github.server_url }}/${{ github.repository }}/tree/${{ github.sha }}"
 
     steps:
       - name: Checkout repository
