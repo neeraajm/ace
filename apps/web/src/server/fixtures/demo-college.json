@@ -1,0 +1,1589 @@
+{
+  "schemaVersion": "ace-institution-v1",
+  "institution": {
+    "id": "ae6ff6d6-0165-4702-b23e-ac77f3cc41e9",
+    "code": "ADC",
+    "name": "ACE Demo College",
+    "shortName": "ACE Demo",
+    "timezone": "Asia/Kolkata",
+    "activePolicyVersion": 1,
+    "config": {
+      "requiredAttendancePercent": 75,
+      "warningMarginPercent": 5,
+      "studentIdentifierLabel": "Student ID",
+      "academicYearLabel": "2026–27"
+    }
+  },
+  "classes": [
+    {
+      "id": "aea4d148-178f-4fda-aca8-c24e45c9dd3c",
+      "code": "CS-2026-S3",
+      "displayCode": "301",
+      "name": "B.Sc. Computer Science (Sem 3)",
+      "department": "Computer Science",
+      "program": "B.Sc. Computer Science",
+      "semesterLabel": "Semester 3",
+      "batchLabel": "Batch of 2026",
+      "classTeacherLoginIdentifier": "ananya.menon"
+    },
+    {
+      "id": "2a984ba9-b9e0-4ece-89e5-0c49d3d822a0",
+      "code": "BA-2026-S1",
+      "displayCode": "102",
+      "name": "B.A. Economics (Sem 1)",
+      "department": "Economics",
+      "program": "B.A. Economics",
+      "semesterLabel": "Semester 1",
+      "batchLabel": "Batch of 2026",
+      "classTeacherLoginIdentifier": "siddharth.rao"
+    }
+  ],
+  "staff": [
+    {
+      "id": "8dc7da1f-0336-4b74-b9c8-ba8ae1c8d1ac",
+      "loginIdentifier": "admin.demo",
+      "displayName": "Dr. Kavita Deshmukh",
+      "role": "admin",
+      "classCode": null
+    },
+    {
+      "id": "c24ca963-5c1a-4691-a747-971266675dbf",
+      "loginIdentifier": "ananya.menon",
+      "displayName": "Prof. Ananya Menon",
+      "role": "class_teacher",
+      "classCode": "CS-2026-S3"
+    },
+    {
+      "id": "20159485-803b-4416-914e-a91e099d3ef0",
+      "loginIdentifier": "siddharth.rao",
+      "displayName": "Prof. Siddharth Rao",
+      "role": "class_teacher",
+      "classCode": "BA-2026-S1"
+    },
+    {
+      "id": "ccd1ad0b-f91d-4584-b8aa-20c48cccba07",
+      "loginIdentifier": "vikram.joshi",
+      "displayName": "Dr. Vikram Joshi",
+      "role": "teacher",
+      "classCode": "CS-2026-S3"
+    },
+    {
+      "id": "843a6324-1cba-46d8-a51a-8a3887a9d383",
+      "loginIdentifier": "priya.sen",
+      "displayName": "Ms. Priya Sen",
+      "role": "teacher",
+      "classCode": "CS-2026-S3"
+    },
+    {
+      "id": "4d520b0b-adcb-4265-9089-74a3f31af00e",
+      "loginIdentifier": "tariq.ahmed",
+      "displayName": "Mr. Tariq Ahmed",
+      "role": "teacher",
+      "classCode": "BA-2026-S1"
+    },
+    {
+      "id": "88624017-486d-489b-9aa6-a8aca1ce5295",
+      "loginIdentifier": "elena.george",
+      "displayName": "Ms. Elena George",
+      "role": "teacher",
+      "classCode": null
+    }
+  ],
+  "subjects": [
+    {
+      "id": "5e51ed01-ceb8-4e04-91db-e162462c70ef",
+      "code": "CS301",
+      "name": "Data Structures & Algorithms",
+      "shortLabel": "DSA",
+      "slotGroup": "CORE",
+      "teacherLoginIdentifiers": [
+        "ananya.menon"
+      ]
+    },
+    {
+      "id": "22d8d12b-01ac-4de0-b616-f6f665f43675",
+      "code": "CS302",
+      "name": "Database Management Systems",
+      "shortLabel": "DBMS",
+      "slotGroup": "CORE",
+      "teacherLoginIdentifiers": [
+        "vikram.joshi",
+        "ananya.menon"
+      ]
+    },
+    {
+      "id": "036e596b-015d-418c-827d-182cbc329e84",
+      "code": "MA301",
+      "name": "Discrete Mathematics",
+      "shortLabel": "MATH",
+      "slotGroup": "MINOR",
+      "teacherLoginIdentifiers": [
+        "priya.sen"
+      ]
+    },
+    {
+      "id": "8cc64a54-964e-4e6e-9dbc-3f6037357d82",
+      "code": "CS303L",
+      "name": "Algorithms Lab",
+      "shortLabel": "DSA LAB",
+      "slotGroup": "LAB",
+      "teacherLoginIdentifiers": [
+        "ananya.menon"
+      ]
+    },
+    {
+      "id": "6302aec5-169f-4271-903e-8b1427b1b1d0",
+      "code": "AI301",
+      "name": "Foundations of Machine Intelligence",
+      "shortLabel": "AI TRACK",
+      "slotGroup": "ELECTIVE",
+      "teacherLoginIdentifiers": [
+        "vikram.joshi"
+      ]
+    },
+    {
+      "id": "9d0b32aa-7229-47b0-b0c2-f362e04d2c42",
+      "code": "SEC301",
+      "name": "Applied Security & Privacy",
+      "shortLabel": "SECURITY",
+      "slotGroup": "ELECTIVE",
+      "teacherLoginIdentifiers": [
+        "priya.sen"
+      ]
+    },
+    {
+      "id": "b5ef6c5e-02a1-46cb-a444-d88448f8c0f7",
+      "code": "HS301",
+      "name": "Technical Writing & Ethics",
+      "shortLabel": "WRITING",
+      "slotGroup": "AEC",
+      "teacherLoginIdentifiers": [
+        "elena.george"
+      ]
+    },
+    {
+      "id": "34cd4337-74ad-4f85-9810-c717f1ead7f5",
+      "code": "EC101",
+      "name": "Principles of Microeconomics",
+      "shortLabel": "MICRO",
+      "slotGroup": "CORE",
+      "teacherLoginIdentifiers": [
+        "siddharth.rao"
+      ]
+    },
+    {
+      "id": "f44d292a-2739-4c1b-a8d7-1f77e41d2222",
+      "code": "EC102",
+      "name": "Quantitative Methods I",
+      "shortLabel": "QUANT",
+      "slotGroup": "MINOR",
+      "teacherLoginIdentifiers": [
+        "tariq.ahmed",
+        "priya.sen"
+      ]
+    },
+    {
+      "id": "30f9ad68-0ba9-4cb8-9193-9b642b738041",
+      "code": "HS101",
+      "name": "Academic Communication",
+      "shortLabel": "COMM",
+      "slotGroup": "AEC",
+      "teacherLoginIdentifiers": [
+        "elena.george"
+      ]
+    }
+  ],
+  "timetableRules": [
+    {
+      "id": "d6dd8c93-4355-4251-b7eb-79a5a2fc9661",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 1,
+      "periodSeq": 1,
+      "slotLabel": "CORE",
+      "subjectCode": "CS301",
+      "teacherLoginIdentifier": "ananya.menon",
+      "startLocalTime": "09:00",
+      "endLocalTime": "09:55",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "fa84954f-186f-48dd-a182-22ea7b094718",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 1,
+      "periodSeq": 2,
+      "slotLabel": "CORE",
+      "subjectCode": "CS302",
+      "teacherLoginIdentifier": "vikram.joshi",
+      "startLocalTime": "10:00",
+      "endLocalTime": "10:55",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "4478e982-80bb-49f0-8418-cfa46f76838b",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 1,
+      "periodSeq": 3,
+      "slotLabel": "MINOR",
+      "subjectCode": "MA301",
+      "teacherLoginIdentifier": "priya.sen",
+      "startLocalTime": "11:15",
+      "endLocalTime": "12:10",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "337167da-d299-4e4d-b85d-651245a5ec39",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 1,
+      "periodSeq": 4,
+      "slotLabel": "ELECTIVE",
+      "subjectCode": "AI301",
+      "teacherLoginIdentifier": "vikram.joshi",
+      "startLocalTime": "12:10",
+      "endLocalTime": "13:05",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "85de5f85-887e-45d7-869c-d325059efbbb",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 1,
+      "periodSeq": 4,
+      "slotLabel": "ELECTIVE",
+      "subjectCode": "SEC301",
+      "teacherLoginIdentifier": "priya.sen",
+      "startLocalTime": "12:10",
+      "endLocalTime": "13:05",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "703bcedd-9a26-4862-a1ca-31b9848dad1f",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 1,
+      "periodSeq": 5,
+      "slotLabel": "LAB",
+      "subjectCode": "CS303L",
+      "teacherLoginIdentifier": "ananya.menon",
+      "startLocalTime": "14:00",
+      "endLocalTime": "15:00",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "1d2e25ef-c77b-4c4d-8d37-ba14f64d7b00",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 2,
+      "periodSeq": 1,
+      "slotLabel": "CORE",
+      "subjectCode": "CS302",
+      "teacherLoginIdentifier": "vikram.joshi",
+      "startLocalTime": "09:00",
+      "endLocalTime": "09:55",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "4f0ce71a-de15-4808-b58d-73e35753ee38",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 2,
+      "periodSeq": 2,
+      "slotLabel": "MINOR",
+      "subjectCode": "MA301",
+      "teacherLoginIdentifier": "priya.sen",
+      "startLocalTime": "10:00",
+      "endLocalTime": "10:55",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "fe3df80c-66d4-4d50-b575-65c1daedb04d",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 2,
+      "periodSeq": 3,
+      "slotLabel": "AEC",
+      "subjectCode": "HS301",
+      "teacherLoginIdentifier": "elena.george",
+      "startLocalTime": "11:15",
+      "endLocalTime": "12:10",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "5c2533af-5c81-409d-9f89-fbe8b0a89826",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 2,
+      "periodSeq": 4,
+      "slotLabel": "CORE",
+      "subjectCode": "CS301",
+      "teacherLoginIdentifier": "ananya.menon",
+      "startLocalTime": "12:10",
+      "endLocalTime": "13:05",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "9d026d6c-3a56-4418-bcf5-8e0dcea67568",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 2,
+      "periodSeq": 5,
+      "slotLabel": "ELECTIVE",
+      "subjectCode": "AI301",
+      "teacherLoginIdentifier": "vikram.joshi",
+      "startLocalTime": "14:00",
+      "endLocalTime": "15:00",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "a7baef0f-92ce-468f-95ad-6bae352fcec3",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 2,
+      "periodSeq": 5,
+      "slotLabel": "ELECTIVE",
+      "subjectCode": "SEC301",
+      "teacherLoginIdentifier": "priya.sen",
+      "startLocalTime": "14:00",
+      "endLocalTime": "15:00",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "2674d66f-ce29-4168-b50b-09ea81de57e8",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 3,
+      "periodSeq": 1,
+      "slotLabel": "MINOR",
+      "subjectCode": "MA301",
+      "teacherLoginIdentifier": "priya.sen",
+      "startLocalTime": "09:00",
+      "endLocalTime": "09:55",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "e629e262-a93e-4e6d-9e7a-5095c7b1dae0",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 3,
+      "periodSeq": 2,
+      "slotLabel": "CORE",
+      "subjectCode": "CS301",
+      "teacherLoginIdentifier": "ananya.menon",
+      "startLocalTime": "10:00",
+      "endLocalTime": "10:55",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "5ffa348a-8924-41ea-aa60-c9ad2c1fea26",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 3,
+      "periodSeq": 3,
+      "slotLabel": "CORE",
+      "subjectCode": "CS302",
+      "teacherLoginIdentifier": "vikram.joshi",
+      "startLocalTime": "11:15",
+      "endLocalTime": "12:10",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "b02a87b6-9677-4ad7-a543-64965eeaa4cb",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 3,
+      "periodSeq": 4,
+      "slotLabel": "ELECTIVE",
+      "subjectCode": "AI301",
+      "teacherLoginIdentifier": "vikram.joshi",
+      "startLocalTime": "12:10",
+      "endLocalTime": "13:05",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "282adaf3-2a32-49b6-b0a8-071d29b02411",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 3,
+      "periodSeq": 4,
+      "slotLabel": "ELECTIVE",
+      "subjectCode": "SEC301",
+      "teacherLoginIdentifier": "priya.sen",
+      "startLocalTime": "12:10",
+      "endLocalTime": "13:05",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "d636c80b-63ba-45d8-9b0e-a8958b6fb512",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 3,
+      "periodSeq": 5,
+      "slotLabel": "AEC",
+      "subjectCode": "HS301",
+      "teacherLoginIdentifier": "elena.george",
+      "startLocalTime": "14:00",
+      "endLocalTime": "15:00",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "df84b9ea-43bf-491d-a07f-f88f0e98198c",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 4,
+      "periodSeq": 1,
+      "slotLabel": "LAB",
+      "subjectCode": "CS303L",
+      "teacherLoginIdentifier": "ananya.menon",
+      "startLocalTime": "09:00",
+      "endLocalTime": "09:55",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "0befb9f7-58ca-41d7-9761-f029ac217da2",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 4,
+      "periodSeq": 2,
+      "slotLabel": "CORE",
+      "subjectCode": "CS301",
+      "teacherLoginIdentifier": "ananya.menon",
+      "startLocalTime": "10:00",
+      "endLocalTime": "10:55",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "fd81039f-93eb-4aa4-8fbe-d3084c954945",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 4,
+      "periodSeq": 3,
+      "slotLabel": "MINOR",
+      "subjectCode": "MA301",
+      "teacherLoginIdentifier": "priya.sen",
+      "startLocalTime": "11:15",
+      "endLocalTime": "12:10",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "dfcd3f11-a785-4870-ac36-93c4170cec53",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 4,
+      "periodSeq": 4,
+      "slotLabel": "CORE",
+      "subjectCode": "CS302",
+      "teacherLoginIdentifier": "vikram.joshi",
+      "startLocalTime": "12:10",
+      "endLocalTime": "13:05",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "eed2d139-bdf6-4cda-b17b-7a7c7820c6ee",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 4,
+      "periodSeq": 5,
+      "slotLabel": "AEC",
+      "subjectCode": "HS301",
+      "teacherLoginIdentifier": "elena.george",
+      "startLocalTime": "14:00",
+      "endLocalTime": "15:00",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "7fd10bed-df27-46dd-8241-f6dfb858822e",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 5,
+      "periodSeq": 1,
+      "slotLabel": "AEC",
+      "subjectCode": "HS301",
+      "teacherLoginIdentifier": "elena.george",
+      "startLocalTime": "09:00",
+      "endLocalTime": "09:55",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "6f36e6e8-e974-4475-ace3-ef2b7e84c637",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 5,
+      "periodSeq": 2,
+      "slotLabel": "CORE",
+      "subjectCode": "CS302",
+      "teacherLoginIdentifier": "vikram.joshi",
+      "startLocalTime": "10:00",
+      "endLocalTime": "10:55",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "e825a990-7938-4b74-a95e-65663004b970",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 5,
+      "periodSeq": 3,
+      "slotLabel": "CORE",
+      "subjectCode": "CS301",
+      "teacherLoginIdentifier": "ananya.menon",
+      "startLocalTime": "11:15",
+      "endLocalTime": "12:10",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "6cbe3a80-3993-4599-b68d-45a337bc05ac",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 5,
+      "periodSeq": 4,
+      "slotLabel": "ELECTIVE",
+      "subjectCode": "AI301",
+      "teacherLoginIdentifier": "vikram.joshi",
+      "startLocalTime": "12:10",
+      "endLocalTime": "13:05",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "fbcb075b-d2db-4289-8917-9419c99def28",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 5,
+      "periodSeq": 4,
+      "slotLabel": "ELECTIVE",
+      "subjectCode": "SEC301",
+      "teacherLoginIdentifier": "priya.sen",
+      "startLocalTime": "12:10",
+      "endLocalTime": "13:05",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "7633f770-6c4f-4c80-b1ee-13ddf1a6d820",
+      "classCode": "CS-2026-S3",
+      "dayOfWeek": 5,
+      "periodSeq": 5,
+      "slotLabel": "MINOR",
+      "subjectCode": "MA301",
+      "teacherLoginIdentifier": "priya.sen",
+      "startLocalTime": "14:00",
+      "endLocalTime": "15:00",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "b07d3b6c-3f6d-4f11-b2a7-c4e9fd8d55c9",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 1,
+      "periodSeq": 1,
+      "slotLabel": "MINOR",
+      "subjectCode": "EC102",
+      "teacherLoginIdentifier": "tariq.ahmed",
+      "startLocalTime": "09:30",
+      "endLocalTime": "10:25",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "407a5064-e718-41a0-adcc-be14902b53e5",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 1,
+      "periodSeq": 2,
+      "slotLabel": "AEC",
+      "subjectCode": "HS101",
+      "teacherLoginIdentifier": "elena.george",
+      "startLocalTime": "10:35",
+      "endLocalTime": "11:30",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "2ee70f1e-3783-4b2a-8c97-59dfca98b786",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 1,
+      "periodSeq": 3,
+      "slotLabel": "CORE",
+      "subjectCode": "EC101",
+      "teacherLoginIdentifier": "siddharth.rao",
+      "startLocalTime": "11:45",
+      "endLocalTime": "12:40",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "19e7ace3-c452-4903-96b7-f90b095d4eb0",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 1,
+      "periodSeq": 4,
+      "slotLabel": "MINOR",
+      "subjectCode": "EC102",
+      "teacherLoginIdentifier": "tariq.ahmed",
+      "startLocalTime": "13:30",
+      "endLocalTime": "14:25",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "7cb99b04-e76a-46b4-baaf-4784c90bc00d",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 2,
+      "periodSeq": 1,
+      "slotLabel": "AEC",
+      "subjectCode": "HS101",
+      "teacherLoginIdentifier": "elena.george",
+      "startLocalTime": "09:30",
+      "endLocalTime": "10:25",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "3753ec08-aff2-4522-b4d1-9e0f69cc9719",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 2,
+      "periodSeq": 2,
+      "slotLabel": "CORE",
+      "subjectCode": "EC101",
+      "teacherLoginIdentifier": "siddharth.rao",
+      "startLocalTime": "10:35",
+      "endLocalTime": "11:30",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "8fcf99a0-b791-439e-acc0-28fb5838038c",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 2,
+      "periodSeq": 3,
+      "slotLabel": "MINOR",
+      "subjectCode": "EC102",
+      "teacherLoginIdentifier": "tariq.ahmed",
+      "startLocalTime": "11:45",
+      "endLocalTime": "12:40",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "9fe1dbac-d1cf-4a78-9bba-51f7fad628f6",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 2,
+      "periodSeq": 4,
+      "slotLabel": "MINOR",
+      "subjectCode": "EC102",
+      "teacherLoginIdentifier": "tariq.ahmed",
+      "startLocalTime": "13:30",
+      "endLocalTime": "14:25",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "81a5ef44-30b8-41c6-b363-4c113908161f",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 3,
+      "periodSeq": 1,
+      "slotLabel": "CORE",
+      "subjectCode": "EC101",
+      "teacherLoginIdentifier": "siddharth.rao",
+      "startLocalTime": "09:30",
+      "endLocalTime": "10:25",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "cf7a6b5e-e32b-459b-a2df-1259f942c222",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 3,
+      "periodSeq": 2,
+      "slotLabel": "MINOR",
+      "subjectCode": "EC102",
+      "teacherLoginIdentifier": "tariq.ahmed",
+      "startLocalTime": "10:35",
+      "endLocalTime": "11:30",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "796df3f1-644e-41f1-90ef-908a51e457d1",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 3,
+      "periodSeq": 3,
+      "slotLabel": "AEC",
+      "subjectCode": "HS101",
+      "teacherLoginIdentifier": "elena.george",
+      "startLocalTime": "11:45",
+      "endLocalTime": "12:40",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "1ad925c5-c8c4-4bb0-889a-17113d5955c1",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 3,
+      "periodSeq": 4,
+      "slotLabel": "MINOR",
+      "subjectCode": "EC102",
+      "teacherLoginIdentifier": "tariq.ahmed",
+      "startLocalTime": "13:30",
+      "endLocalTime": "14:25",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "f8610538-17af-4937-8a9c-5feaba03aebf",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 4,
+      "periodSeq": 1,
+      "slotLabel": "MINOR",
+      "subjectCode": "EC102",
+      "teacherLoginIdentifier": "tariq.ahmed",
+      "startLocalTime": "09:30",
+      "endLocalTime": "10:25",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "d512018b-9c79-4600-a775-33f22dfad9a0",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 4,
+      "periodSeq": 2,
+      "slotLabel": "AEC",
+      "subjectCode": "HS101",
+      "teacherLoginIdentifier": "elena.george",
+      "startLocalTime": "10:35",
+      "endLocalTime": "11:30",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "188c49de-43dd-48d9-80b8-876f138a0498",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 4,
+      "periodSeq": 3,
+      "slotLabel": "CORE",
+      "subjectCode": "EC101",
+      "teacherLoginIdentifier": "siddharth.rao",
+      "startLocalTime": "11:45",
+      "endLocalTime": "12:40",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "f297d3cc-8e11-43e5-9dd7-1122ec2e69b5",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 4,
+      "periodSeq": 4,
+      "slotLabel": "MINOR",
+      "subjectCode": "EC102",
+      "teacherLoginIdentifier": "tariq.ahmed",
+      "startLocalTime": "13:30",
+      "endLocalTime": "14:25",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "1c29537d-8f74-4132-b594-8241342775a5",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 5,
+      "periodSeq": 1,
+      "slotLabel": "AEC",
+      "subjectCode": "HS101",
+      "teacherLoginIdentifier": "elena.george",
+      "startLocalTime": "09:30",
+      "endLocalTime": "10:25",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "f1692a67-6d8b-4881-935a-0861f92f0248",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 5,
+      "periodSeq": 2,
+      "slotLabel": "CORE",
+      "subjectCode": "EC101",
+      "teacherLoginIdentifier": "siddharth.rao",
+      "startLocalTime": "10:35",
+      "endLocalTime": "11:30",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "f967cfcf-7008-4c20-92dd-05fac6015cc5",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 5,
+      "periodSeq": 3,
+      "slotLabel": "MINOR",
+      "subjectCode": "EC102",
+      "teacherLoginIdentifier": "tariq.ahmed",
+      "startLocalTime": "11:45",
+      "endLocalTime": "12:40",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    },
+    {
+      "id": "1285d8ee-32ee-4465-9561-bbed476d66a9",
+      "classCode": "BA-2026-S1",
+      "dayOfWeek": 5,
+      "periodSeq": 4,
+      "slotLabel": "MINOR",
+      "subjectCode": "EC102",
+      "teacherLoginIdentifier": "tariq.ahmed",
+      "startLocalTime": "13:30",
+      "endLocalTime": "14:25",
+      "effectiveFrom": "2026-07-01",
+      "effectiveTo": null,
+      "version": 1
+    }
+  ],
+  "students": [
+    {
+      "id": "6e0a059d-0ffd-4641-afa4-3eac5a4b2111",
+      "userId": "19260ffb-97be-4346-839d-9b727640b840",
+      "classCode": "CS-2026-S3",
+      "rollNo": 1,
+      "studentCode": "DEM-CS-2026-001",
+      "loginIdentifier": "dem-cs-001",
+      "displayName": "Aarav Sharma",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "AI301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "eaf33dc9-5ae3-47d2-b446-ef44a3e8b43e",
+      "userId": "9f1f00ff-9896-4642-a355-db4c9c98f601",
+      "classCode": "CS-2026-S3",
+      "rollNo": 2,
+      "studentCode": "DEM-CS-2026-002",
+      "loginIdentifier": "dem-cs-002",
+      "displayName": "Diya Nair",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "SEC301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "ea5c3839-2e41-4676-b582-2b27260fb1c0",
+      "userId": "fa3874e8-b6d3-4705-ab72-571bc3c2da6e",
+      "classCode": "CS-2026-S3",
+      "rollNo": 3,
+      "studentCode": "DEM-CS-2026-003",
+      "loginIdentifier": "dem-cs-003",
+      "displayName": "Kabir Verma",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "AI301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "3c8046f9-59bc-4246-92a0-44467cf8feec",
+      "userId": "23e7a665-76fc-41ce-acc7-d65e7a6cf31b",
+      "classCode": "CS-2026-S3",
+      "rollNo": 4,
+      "studentCode": "DEM-CS-2026-004",
+      "loginIdentifier": "dem-cs-004",
+      "displayName": "Meera Krishnan",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "SEC301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "8c933175-572e-44aa-a16b-dd1a33362314",
+      "userId": "28be396e-960e-436b-96d6-9c55d8d70d55",
+      "classCode": "CS-2026-S3",
+      "rollNo": 5,
+      "studentCode": "DEM-CS-2026-005",
+      "loginIdentifier": "dem-cs-005",
+      "displayName": "Rohan Kulkarni",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "AI301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "f592f3d5-47d8-4172-87ef-7e5da22c2c08",
+      "userId": "f32b0109-0508-4d47-87c5-b6e0efd1c3c5",
+      "classCode": "CS-2026-S3",
+      "rollNo": 6,
+      "studentCode": "DEM-CS-2026-006",
+      "loginIdentifier": "dem-cs-006",
+      "displayName": "Sana Farooq",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "SEC301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "d5bfd6b9-564f-4699-bb8a-65b96169c2e0",
+      "userId": "b86adcaa-e58d-4052-a833-5ad399aa1d3b",
+      "classCode": "CS-2026-S3",
+      "rollNo": 7,
+      "studentCode": "DEM-CS-2026-007",
+      "loginIdentifier": "dem-cs-007",
+      "displayName": "Ishaan Iyer",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "AI301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "832c752b-458e-4d96-8e43-cfcb5aaffb90",
+      "userId": "777acad2-ba78-470f-844b-5484ad77bdc8",
+      "classCode": "CS-2026-S3",
+      "rollNo": 8,
+      "studentCode": "DEM-CS-2026-008",
+      "loginIdentifier": "dem-cs-008",
+      "displayName": "Neha Bansal",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "SEC301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "1c643597-5950-47bd-8372-ca6b4cf9cf0e",
+      "userId": "19a7a7a6-1dc8-4f22-82a5-b495e10131d9",
+      "classCode": "CS-2026-S3",
+      "rollNo": 9,
+      "studentCode": "DEM-CS-2026-009",
+      "loginIdentifier": "dem-cs-009",
+      "displayName": "Aditya Menon",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "AI301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "c0300e72-6266-40dd-aeea-b18106c56487",
+      "userId": "ccf7409d-bb09-4f17-827f-d56be4f34cd2",
+      "classCode": "CS-2026-S3",
+      "rollNo": 10,
+      "studentCode": "DEM-CS-2026-010",
+      "loginIdentifier": "dem-cs-010",
+      "displayName": "Tanya Bose",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "SEC301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "71b8412c-0b0f-4aad-ae7d-143bf1532f90",
+      "userId": "b752cf24-a15e-45b1-843c-66010c3febb3",
+      "classCode": "CS-2026-S3",
+      "rollNo": 11,
+      "studentCode": "DEM-CS-2026-011",
+      "loginIdentifier": "dem-cs-011",
+      "displayName": "Vivaan Kapoor",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "AI301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "35047273-67d8-4cd3-b94c-da32bcb70994",
+      "userId": "889054dd-fdbd-4580-ad3d-4c81634d85bc",
+      "classCode": "CS-2026-S3",
+      "rollNo": 12,
+      "studentCode": "DEM-CS-2026-012",
+      "loginIdentifier": "dem-cs-012",
+      "displayName": "Riya Deshpande",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "SEC301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "b571a94c-1255-4a94-8c92-832e2829920a",
+      "userId": "449de216-0d1d-453c-a6e3-47183b2a2e75",
+      "classCode": "CS-2026-S3",
+      "rollNo": 13,
+      "studentCode": "DEM-CS-2026-013",
+      "loginIdentifier": "dem-cs-013",
+      "displayName": "Arjun Pillai",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "AI301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "fe61e72a-4c46-4eea-9be0-c0bc14313e0f",
+      "userId": "e6944893-7ded-441e-98c5-854437e08d81",
+      "classCode": "CS-2026-S3",
+      "rollNo": 14,
+      "studentCode": "DEM-CS-2026-014",
+      "loginIdentifier": "dem-cs-014",
+      "displayName": "Zoya Siddiqui",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "SEC301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "75603951-4c90-443b-8e5f-15ec0e9834ef",
+      "userId": "c4d1df8a-4fdd-4e9f-acbf-1b61cf8ada5e",
+      "classCode": "CS-2026-S3",
+      "rollNo": 15,
+      "studentCode": "DEM-CS-2026-015",
+      "loginIdentifier": "dem-cs-015",
+      "displayName": "Devansh Jain",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "AI301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "748cf150-e36f-41cc-b12c-1fec980f661a",
+      "userId": "d053d05c-7777-42ac-9b38-2f0e51ddf9fd",
+      "classCode": "CS-2026-S3",
+      "rollNo": 16,
+      "studentCode": "DEM-CS-2026-016",
+      "loginIdentifier": "dem-cs-016",
+      "displayName": "Anika Chatterjee",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "SEC301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "94723f02-16a5-4cf5-bc47-70dca7be1f23",
+      "userId": "75332290-25de-432c-980b-758efe2515d0",
+      "classCode": "CS-2026-S3",
+      "rollNo": 17,
+      "studentCode": "DEM-CS-2026-017",
+      "loginIdentifier": "dem-cs-017",
+      "displayName": "Karan Malhotra",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "AI301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "c95d0d16-14f8-4045-80a5-2dee11d93dc7",
+      "userId": "c903b541-414f-4f5e-8b98-1d8cd72d9a57",
+      "classCode": "CS-2026-S3",
+      "rollNo": 18,
+      "studentCode": "DEM-CS-2026-018",
+      "loginIdentifier": "dem-cs-018",
+      "displayName": "Pooja Subramanian",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "SEC301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "1e7cafcd-0e47-4610-a5e2-d161a98d4765",
+      "userId": "68ee4296-1186-47a0-861d-cb9a50d76d67",
+      "classCode": "CS-2026-S3",
+      "rollNo": 19,
+      "studentCode": "DEM-CS-2026-019",
+      "loginIdentifier": "dem-cs-019",
+      "displayName": "Nikhil Varma",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "AI301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "dc86a8dd-7832-48cb-b030-14c2b42c3d40",
+      "userId": "edfff984-ec82-47c5-8196-13bdf168f2ad",
+      "classCode": "CS-2026-S3",
+      "rollNo": 20,
+      "studentCode": "DEM-CS-2026-020",
+      "loginIdentifier": "dem-cs-020",
+      "displayName": "Shruti Gokhale",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "SEC301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "8c704dd5-4f3c-4703-9b59-5b1b8aaf0d50",
+      "userId": "f8bcd9cf-f6a6-4af1-a48d-6704dbe133f9",
+      "classCode": "CS-2026-S3",
+      "rollNo": 21,
+      "studentCode": "DEM-CS-2026-021",
+      "loginIdentifier": "dem-cs-021",
+      "displayName": "Pranav Tiwari",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "AI301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "fd37f089-6f7e-43c7-9335-225b8ad17ee2",
+      "userId": "9ce04895-3cc0-4850-9e45-021446d1d087",
+      "classCode": "CS-2026-S3",
+      "rollNo": 22,
+      "studentCode": "DEM-CS-2026-022",
+      "loginIdentifier": "dem-cs-022",
+      "displayName": "Kavya Sundaram",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "SEC301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "2fc59863-1966-4095-bb6a-ebb956a3fc48",
+      "userId": "f78efda3-c680-4ab4-8c66-6dee1b974ed7",
+      "classCode": "CS-2026-S3",
+      "rollNo": 23,
+      "studentCode": "DEM-CS-2026-023",
+      "loginIdentifier": "dem-cs-023",
+      "displayName": "Siddhant Hegde",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "AI301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "d56e2c32-38ca-4792-8709-32223e82501e",
+      "userId": "3bf6ad62-437e-4dab-90f9-419805fc9439",
+      "classCode": "CS-2026-S3",
+      "rollNo": 24,
+      "studentCode": "DEM-CS-2026-024",
+      "loginIdentifier": "dem-cs-024",
+      "displayName": "Nandini Sengupta",
+      "enrolledSubjectCodes": [
+        "CS301",
+        "CS302",
+        "MA301",
+        "CS303L",
+        "HS301",
+        "SEC301"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "b64103a8-9dfc-4b8a-9d7d-f0fd97257f2e",
+      "userId": "3cad9264-e1f2-49ee-921c-dc167f10b717",
+      "classCode": "BA-2026-S1",
+      "rollNo": 1,
+      "studentCode": "DEM-EC-2026-001",
+      "loginIdentifier": "dem-ec-001",
+      "displayName": "Reyansh Gupta",
+      "enrolledSubjectCodes": [
+        "EC101",
+        "EC102",
+        "HS101"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "00c420ce-3481-4bcc-8951-27eaa31ae428",
+      "userId": "dd6e6da3-380e-4530-9741-bf487050a6c0",
+      "classCode": "BA-2026-S1",
+      "rollNo": 2,
+      "studentCode": "DEM-EC-2026-002",
+      "loginIdentifier": "dem-ec-002",
+      "displayName": "Ira Nambiar",
+      "enrolledSubjectCodes": [
+        "EC101",
+        "EC102",
+        "HS101"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "5ff39b73-3dad-4fbc-a426-4a5413928315",
+      "userId": "fc78f6d7-e7de-4305-98b0-1d13d5d3e2c5",
+      "classCode": "BA-2026-S1",
+      "rollNo": 3,
+      "studentCode": "DEM-EC-2026-003",
+      "loginIdentifier": "dem-ec-003",
+      "displayName": "Manav Sengupta",
+      "enrolledSubjectCodes": [
+        "EC101",
+        "EC102",
+        "HS101"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "dafdb827-a81c-4f4e-9f24-d92329f1de29",
+      "userId": "33386490-e7ac-453a-a8da-971a130fd279",
+      "classCode": "BA-2026-S1",
+      "rollNo": 4,
+      "studentCode": "DEM-EC-2026-004",
+      "loginIdentifier": "dem-ec-004",
+      "displayName": "Tara Venkatesh",
+      "enrolledSubjectCodes": [
+        "EC101",
+        "EC102",
+        "HS101"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "c6071dd1-26ec-4344-8454-22620f3722ae",
+      "userId": "32843cfb-4e89-450f-9c0c-5ead2883e842",
+      "classCode": "BA-2026-S1",
+      "rollNo": 5,
+      "studentCode": "DEM-EC-2026-005",
+      "loginIdentifier": "dem-ec-005",
+      "displayName": "Samarth Bhat",
+      "enrolledSubjectCodes": [
+        "EC101",
+        "EC102",
+        "HS101"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "64da2581-b0fc-4899-bf83-5a955bbc23ab",
+      "userId": "9c6d5781-b03e-4a36-9f02-04e7f110c2c3",
+      "classCode": "BA-2026-S1",
+      "rollNo": 6,
+      "studentCode": "DEM-EC-2026-006",
+      "loginIdentifier": "dem-ec-006",
+      "displayName": "Aditi Saxena",
+      "enrolledSubjectCodes": [
+        "EC101",
+        "EC102",
+        "HS101"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "027a54e2-a7a4-46d8-b9f2-7a4a9371ad28",
+      "userId": "658f1fb5-3748-4ce9-8645-497afa9998f5",
+      "classCode": "BA-2026-S1",
+      "rollNo": 7,
+      "studentCode": "DEM-EC-2026-007",
+      "loginIdentifier": "dem-ec-007",
+      "displayName": "Yashwant Rao",
+      "enrolledSubjectCodes": [
+        "EC101",
+        "EC102",
+        "HS101"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "25d78d65-7d81-4f97-b092-bec141da1070",
+      "userId": "a07a4fe7-b942-4fa9-aa35-936006646671",
+      "classCode": "BA-2026-S1",
+      "rollNo": 8,
+      "studentCode": "DEM-EC-2026-008",
+      "loginIdentifier": "dem-ec-008",
+      "displayName": "Lakshmi Subramanian",
+      "enrolledSubjectCodes": [
+        "EC101",
+        "EC102",
+        "HS101"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "57628389-2e59-4d01-9fbb-35afa9642703",
+      "userId": "41ec1077-a662-48bd-895f-aa7183f84f03",
+      "classCode": "BA-2026-S1",
+      "rollNo": 9,
+      "studentCode": "DEM-EC-2026-009",
+      "loginIdentifier": "dem-ec-009",
+      "displayName": "Harshvardhan Roy",
+      "enrolledSubjectCodes": [
+        "EC101",
+        "EC102",
+        "HS101"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "54e019cd-a3e7-4569-92b5-3480660218bf",
+      "userId": "7679963f-d4f7-45eb-b39a-a1d7048ead3b",
+      "classCode": "BA-2026-S1",
+      "rollNo": 10,
+      "studentCode": "DEM-EC-2026-010",
+      "loginIdentifier": "dem-ec-010",
+      "displayName": "Suhana Qureshi",
+      "enrolledSubjectCodes": [
+        "EC101",
+        "EC102",
+        "HS101"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "6b9dc83b-1b82-467a-b24a-7bdca17aaa0f",
+      "userId": "12da2735-7609-4d29-aa6f-e94191c08a8a",
+      "classCode": "BA-2026-S1",
+      "rollNo": 11,
+      "studentCode": "DEM-EC-2026-011",
+      "loginIdentifier": "dem-ec-011",
+      "displayName": "Kshitij Pathak",
+      "enrolledSubjectCodes": [
+        "EC101",
+        "EC102",
+        "HS101"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "57089edf-f13b-47ef-8f12-15ec67cba392",
+      "userId": "0c105968-fdca-4a7d-ac0b-a485beacce36",
+      "classCode": "BA-2026-S1",
+      "rollNo": 12,
+      "studentCode": "DEM-EC-2026-012",
+      "loginIdentifier": "dem-ec-012",
+      "displayName": "Nidhi Kurian",
+      "enrolledSubjectCodes": [
+        "EC101",
+        "EC102",
+        "HS101"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "fbd6fb35-0cc0-4fb5-830e-c254e6b36ee0",
+      "userId": "305b6734-6cb0-4380-a5a1-156ae70ee300",
+      "classCode": "BA-2026-S1",
+      "rollNo": 13,
+      "studentCode": "DEM-EC-2026-013",
+      "loginIdentifier": "dem-ec-013",
+      "displayName": "Varun Chawla",
+      "enrolledSubjectCodes": [
+        "EC101",
+        "EC102",
+        "HS101"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "3d68c2ff-d9d1-4634-acdf-5ee4eb7aae3d",
+      "userId": "383ed64e-3887-4b17-ab64-35ddba7059ae",
+      "classCode": "BA-2026-S1",
+      "rollNo": 14,
+      "studentCode": "DEM-EC-2026-014",
+      "loginIdentifier": "dem-ec-014",
+      "displayName": "Swati Rajagopal",
+      "enrolledSubjectCodes": [
+        "EC101",
+        "EC102",
+        "HS101"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "dae1f577-a822-4a50-9fb8-78ee1ac3435a",
+      "userId": "11876686-e4bf-41c5-a61e-15b534a608e5",
+      "classCode": "BA-2026-S1",
+      "rollNo": 15,
+      "studentCode": "DEM-EC-2026-015",
+      "loginIdentifier": "dem-ec-015",
+      "displayName": "Omkar Salvi",
+      "enrolledSubjectCodes": [
+        "EC101",
+        "EC102",
+        "HS101"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "36a57cb1-b465-4551-b455-439bc0a6cc31",
+      "userId": "0bf4fc56-c36f-463c-9789-bdec4345cce1",
+      "classCode": "BA-2026-S1",
+      "rollNo": 16,
+      "studentCode": "DEM-EC-2026-016",
+      "loginIdentifier": "dem-ec-016",
+      "displayName": "Farah Ansari",
+      "enrolledSubjectCodes": [
+        "EC101",
+        "EC102",
+        "HS101"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "8e75c729-181a-4a63-a8db-40fe0cd45532",
+      "userId": "c0e82af1-7738-442c-9271-9b61ef342baa",
+      "classCode": "BA-2026-S1",
+      "rollNo": 17,
+      "studentCode": "DEM-EC-2026-017",
+      "loginIdentifier": "dem-ec-017",
+      "displayName": "Gautam Sinha",
+      "enrolledSubjectCodes": [
+        "EC101",
+        "EC102",
+        "HS101"
+      ],
+      "enrollmentStatus": "active"
+    },
+    {
+      "id": "56de7614-5ae2-41be-96b3-e83f422c6d52",
+      "userId": "ce462521-4763-45ae-a381-490cb79d330e",
+      "classCode": "BA-2026-S1",
+      "rollNo": 18,
+      "studentCode": "DEM-EC-2026-018",
+      "loginIdentifier": "dem-ec-018",
+      "displayName": "Maitreyi Iyer",
+      "enrolledSubjectCodes": [
+        "EC101",
+        "EC102",
+        "HS101"
+      ],
+      "enrollmentStatus": "active"
+    }
+  ],
+  "calendarExceptions": []
+}

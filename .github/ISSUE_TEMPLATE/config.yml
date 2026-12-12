@@ -1,0 +1,4 @@
+# Before public GitHub launch, once neeraajm/ace and Private Vulnerability
+# Reporting are live, maintainer can optionally configure verified contact_links here.
+# Security reports MUST follow SECURITY.md rather than public issues.
+blank_issues_enabled: true

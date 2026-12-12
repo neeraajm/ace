@@ -1,0 +1,106 @@
+# CI workflow hardened with verified full-SHA action pins, explicit job timeouts,
+# and documented PostgreSQL 18 container image policy.
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  verify-web:
+    name: Verify Web App & Tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      AUTH_SESSION_SECRET: ci-synthetic-test-session-secret-0123456789abcdef
+      ATTENDANCE_POC_MODE: "false"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+
+      - name: Install web dependencies
+        run: npm --prefix apps/web ci
+
+      - name: Verify version synchronization, lint, typecheck, tests, and build
+        run: npm run verify
+
+  verify-postgres-schema:
+    name: Verify PostgreSQL Migrations, Schema & Seed
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    services:
+      # Image policy: pin major PostgreSQL 18 Alpine stream so CI stays aligned with
+      # Neon/deployment PostgreSQL 18 while receiving automated minor security patches.
+      postgres:
+        image: postgres:18-alpine
+        env:
+          POSTGRES_USER: attendance_ci
+          POSTGRES_PASSWORD: attendance_ci_password
+          POSTGRES_DB: attendance_ci
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd="pg_isready -U attendance_ci -d attendance_ci"
+          --health-interval=10s
+          --health-timeout=5s
+          --health-retries=5
+
+    env:
+      ACE_STORAGE_MODE: postgres
+      ACE_DB_ENV: development
+      DATABASE_URL: postgresql://attendance_ci:attendance_ci_password@localhost:5432/attendance_ci
+      DATABASE_URL_UNPOOLED: postgresql://attendance_ci:attendance_ci_password@localhost:5432/attendance_ci
+      AUTH_SESSION_SECRET: ci-synthetic-test-session-secret-0123456789abcdef
+      ATTENDANCE_POC_MODE: "true"
+      ACE_RUN_PG_INTEGRATION: "true"
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+
+      - name: Setup Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "24"
+          cache: npm
+          cache-dependency-path: apps/web/package-lock.json
+
+      - name: Install web dependencies
+        run: npm --prefix apps/web ci
+
+      - name: Verify committed migrations and zero schema drift
+        run: npm run db:check
+
+      - name: Validate institutional dataset validator CLI offline
+        run: npm run db:validate:institution -- src/server/fixtures/demo-college.json --generate-temp-passwords
+
+      - name: Apply committed SQL migrations to disposable PostgreSQL
+        run: npm run db:migrate
+
+      - name: Verify repeated migration execution is idempotent
+        run: npm run db:migrate
+
+      - name: Verify applied schema, readiness, synthetic seeding, and integration lifecycle
+        run: node tests/postgres-lifecycle.integration.ts
+
+      - name: Verify comprehensive PostgreSQL integration, concurrency, importer, and parity suites
+        run: npm run test:pg

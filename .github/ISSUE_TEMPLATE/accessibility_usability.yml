@@ -1,0 +1,42 @@
+name: Accessibility or Usability Feedback
+description: Report keyboard, screen-reader, contrast, touch-target, or mobile layout friction.
+title: "[A11y / UX]: "
+labels:
+  - accessibility
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Safety & Privacy Reminder:**
+        > Educators, students, and contributors are warmly encouraged to report usability or accessibility barriers.
+        > Never attach unredacted screenshots containing real student names, IDs, or private institutional records.
+  - type: input
+    id: page_area
+    attributes:
+      label: Page or Workflow
+      description: Which view or control is affected (using synthetic demo screen names)?
+      placeholder: /student -> Calendar inline year picker
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Device & Assistive Technology (if applicable)
+      description: Browser, viewport/phone model, OS theme, keyboard-only navigation, or screen reader used.
+      placeholder: "Mobile Chrome (390px) / TalkBack / Keyboard Tab navigation"
+    validations:
+      required: true
+  - type: textarea
+    id: barrier
+    attributes:
+      label: Barrier Encountered
+      description: Describe what prevented smooth keyboard, screen-reader, visual, or touch interaction.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: Privacy Check
+      options:
+        - label: I removed all real personal/student names, registration IDs, and credentials from any attached descriptions or screenshots.
+          required: true

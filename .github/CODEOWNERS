@@ -1,0 +1,5 @@
+# Default review ownership for ACE (Adaptive Campus Ecosystem).
+# NOTE: CODEOWNERS documents intended reviewers only; it does not enforce branch
+# protection or merge approvals until repository rulesets are enabled on GitHub.
+
+* @neeraajm

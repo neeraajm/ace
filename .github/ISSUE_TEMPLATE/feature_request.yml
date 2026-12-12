@@ -1,0 +1,52 @@
+name: Feature Request
+description: Propose a focused enhancement for ACE (Adaptive Campus Ecosystem).
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Proposal Note:** Larger architectural or product changes may be discussed in GitHub Discussions prior to implementation (see `GOVERNANCE.md`).
+        > Never include private institutional rosters, credentials, database URIs, or confidential institutional details.
+  - type: dropdown
+    id: role
+    attributes:
+      label: Affected User Role
+      description: Which user role or audience benefits most from this proposal?
+      options:
+        - Student
+        - Subject Teacher
+        - Class Teacher
+        - Administrator / Deployer
+        - Contributor / Developer
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Use Case
+      description: Describe the classroom or operational problem using generalized, non-confidential details.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Behavior
+      description: Explain how the feature should behave across institutions without violating privacy or attendance integrity boundaries.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered (Optional)
+      description: Note alternative approaches or tradeoffs evaluated.
+    validations:
+      required: false
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: Privacy & Security Check
+      options:
+        - label: I confirmed this proposal contains zero private institutional data, student records, or secrets.
+          required: true

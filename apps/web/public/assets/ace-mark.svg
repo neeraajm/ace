@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" role="img" aria-label="ACE mark">
+  <g>
+    <line x1="9.926" y1="8.481" x2="5.384" y2="16.348" stroke="currentColor" stroke-width="1.63" stroke-linecap="round" />
+    <line x1="7.236" y1="19.556" x2="16.764" y2="19.556" stroke="currentColor" stroke-width="1.63" stroke-linecap="round" />
+    <line x1="18.616" y1="16.348" x2="14.074" y2="8.481" stroke="currentColor" stroke-width="1.63" stroke-linecap="round" />
+    <circle cx="12" cy="4.889" r="1.704" stroke="currentColor" stroke-width="1.185" fill="none" />
+    <circle cx="3.532" cy="19.556" r="1.852" fill="currentColor" />
+    <circle cx="20.468" cy="19.556" r="1.852" fill="currentColor" />
+  </g>
+</svg>

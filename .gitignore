@@ -1,0 +1,35 @@
+# Internal & experimental workspaces (excluded from public repository)
+/internal/
+/experiments/
+
+# Local AI agent configuration
+/.agents/
+/.codex/
+
+# Dependencies & build outputs
+node_modules/
+apps/web/node_modules/
+apps/web/.next/
+apps/web/out/
+apps/web/build/
+apps/web/coverage/
+apps/web/*.tsbuildinfo
+apps/web/next-env.d.ts
+
+# Environment & secrets
+.env
+.env*
+!.env.example
+!apps/web/.env.example
+.neon
+.neon.*
+
+# Local dev runtime state
+apps/web/.poc-state.json
+apps/web/.attendance-dev.json
+
+# OS & logs
+.DS_Store
+*.pem
+*.log
+npm-debug.log*
