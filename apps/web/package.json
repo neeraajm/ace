@@ -23,7 +23,7 @@
   },
   "dependencies": {
     "@neon/config": "^1.14.20",
-    "@neon/env": "^2.1.23",
+    "@neon/env": "^2.1.27",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.45.4",
